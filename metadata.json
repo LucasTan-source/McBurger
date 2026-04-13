@@ -1,0 +1,5 @@
+{
+  "name": "McBurger Global",
+  "description": "High-converting, modern fast-food website for global ordering and rewards.",
+  "requestFramePermissions": ["geolocation"]
+}
